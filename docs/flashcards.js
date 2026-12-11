@@ -17,6 +17,59 @@ export const categories = [
 
 export const flashcards = [
   {
+    id: "pdf-power-reading-brief-real",
+    category: "Building Production Apps",
+    mode: "real_world",
+    fieldNoteTitle: "Building PDF Power With Claude: A Small App For The Way I Read",
+    fieldNotePath: "field-notes/2026-12-11-pdf-power-reading-workflow.md",
+    fieldNoteUrl: `${NOTE_BASE}/2026-12-11-pdf-power-reading-workflow.md`,
+    question: "What turned my request for a lightweight PDF viewer into a useful product brief?",
+    answer:
+      "I described the reading experience: Windows 11 at 4K and 350% scaling, a black-and-cyan interface, exact zoom and navigation keys, fullscreen without chrome, and no editing. Claude handled implementation; I judged the result while reading a real magazine. The screenshots show the visible result, while Claude's timing and memory figures remain attributed reports rather than independent benchmarks.",
+    tags: ["PDF Power", "personal workflow", "acceptance criteria"],
+    sources: [],
+  },
+  {
+    id: "pdf-power-description-discernment-official",
+    category: "Building Production Apps",
+    mode: "official",
+    fieldNoteTitle: "Building PDF Power With Claude: A Small App For The Way I Read",
+    fieldNotePath: "field-notes/2026-12-11-pdf-power-reading-workflow.md",
+    fieldNoteUrl: `${NOTE_BASE}/2026-12-11-pdf-power-reading-workflow.md`,
+    question: "Why does the 4D framework need both Description and Discernment?",
+    answer:
+      "Description communicates the desired output, process, and behavior. Discernment assesses what comes back, informing the next description. Rick Dakan, Joseph Feller, and Anthropic's framework treats that feedback loop as distinct from Delegation, which divides the work, and Diligence, which retains responsibility for how it is done and used.",
+    tags: ["AI Fluency", "4D framework", "feedback loop"],
+    sources: [
+      {
+        label: "Claude Academy: The 4D Framework",
+        url: "https://academy.claude.com/courses/ai-fluency-framework-foundations/the-4d-framework",
+      },
+      {
+        label: "Claude Academy: The Description-Discernment Loop",
+        url: "https://academy.claude.com/courses/ai-fluency-framework-foundations/the-description-discernment-loop",
+      },
+    ],
+  },
+  {
+    id: "pdf-power-display-scaling-official",
+    category: "Building Production Apps",
+    mode: "official",
+    fieldNoteTitle: "Building PDF Power With Claude: A Small App For The Way I Read",
+    fieldNotePath: "field-notes/2026-12-11-pdf-power-reading-workflow.md",
+    fieldNoteUrl: `${NOTE_BASE}/2026-12-11-pdf-power-reading-workflow.md`,
+    question: "Why isn't Windows display scaling the same thing as PDF zoom?",
+    answer:
+      "Display DPI affects how desktop application coordinates and UI map to screen pixels; PDF zoom controls the document's scale within that application. Microsoft's high-DPI guidance requires deliberate handling of DPI awareness and changes. A 4K display at 350% scaling is a concrete test environment, not a guarantee that all rendering and layouts will work automatically.",
+    tags: ["Windows", "DPI awareness", "PDF rendering"],
+    sources: [
+      {
+        label: "Microsoft: High-DPI desktop application development",
+        url: "https://learn.microsoft.com/en-us/windows/win32/hidpi/high-dpi-desktop-application-development-on-windows",
+      },
+    ],
+  },
+  {
     id: "shadowprowl-gameplay-lore-real",
     category: "Creative Tools & Game Development",
     mode: "real_world",
