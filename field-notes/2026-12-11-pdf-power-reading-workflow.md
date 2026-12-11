@@ -282,8 +282,6 @@ use, the screenshots, inspectable code, and Claude's attributed build report.
 
 - [PDF Power source, installation guide, and screenshots](https://github.com/disbitski/pdf-power)
 - [PDF Power implementation reviewed for this note](https://github.com/disbitski/pdf-power/tree/e782ba385ae1e62c5080185b4f4d27a3873fc2b1)
-- Claude's supplied PDF Power build retrospective: implementation history and
-  reported checks, not an independent benchmark dataset.
 - Anthropic, [Getting started with Claude Cowork](https://claude.com/resources/guides/claude-cowork-product-guide/getting-started)
 - Claude Academy, [The 4D Framework](https://academy.claude.com/courses/ai-fluency-framework-foundations/the-4d-framework)
 - Claude Academy, [The Description-Discernment loop](https://academy.claude.com/courses/ai-fluency-framework-foundations/the-description-discernment-loop)
