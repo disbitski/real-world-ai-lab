@@ -4,6 +4,14 @@ Date: 2026-12-11
 
 ![PDF Power in its normal Windows view, displaying the December 2026 cover of COMPUTE!'s Gazette with a black-and-cyan title bar, menus, and reading status.](assets/2026-12-11-pdf-power-reading-workflow/hero.webp)
 
+<!-- podcast-links:start -->
+## Listen To This Field Note
+
+This field note is also available as **Season 1, Episode 13** of *The Age We Build*.
+
+- [Listen on the Web](https://podcast.thedavedev.com/episodes/pdf-power-reading-workflow)
+<!-- podcast-links:end -->
+
 *Original screenshot of the running Windows application. Magazine cover:
 COMPUTE! Publications, Inc. The subscription PDF is not redistributed.*
 

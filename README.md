@@ -48,7 +48,7 @@ Short journal-style notes from hands-on AI workflow experiments:
 
 ### Building Production Apps
 
-- [Building PDF Power With Claude: A Small App For The Way I Read](field-notes/2026-12-11-pdf-power-reading-workflow.md) | [App source and screenshots](https://github.com/disbitski/pdf-power)
+- [Building PDF Power With Claude: A Small App For The Way I Read](field-notes/2026-12-11-pdf-power-reading-workflow.md) | [Listen: S1 E13](https://podcast.thedavedev.com/episodes/pdf-power-reading-workflow) | [App source and screenshots](https://github.com/disbitski/pdf-power)
 - [From Morrowward to MacRes4K—When AI-Built Experience Compounds](field-notes/2026-07-21-building-macres4k-with-codex.md)
 - [The Loop That Built Morrowward: Delegation, Discernment, and Four Days of Human–AI Work](field-notes/2026-07-21-morrowward-delegation-discernment-loop.md)
 - [OpenAI Build Week: From a QR Code to Production in Four Days](field-notes/2026-07-21-openai-build-week-four-days.md)
