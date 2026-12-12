@@ -10,6 +10,7 @@ Date: 2026-12-11
 This field note is also available as **Season 1, Episode 13** of *The Age We Build*.
 
 - [Listen on the Web](https://podcast.thedavedev.com/episodes/pdf-power-reading-workflow)
+- [Watch on YouTube](https://www.youtube.com/watch?v=jGRA9syU8T4)
 <!-- podcast-links:end -->
 
 *Original screenshot of the running Windows application. Magazine cover:
